@@ -31,6 +31,7 @@ system with a console-based user interface.
 
 ### UC-1: Select Session
 **Actor:** User.
+
 **Precondition:** The timer is idle, and the three session types
 (Focus, Short Break, and Long Break) are predefined.
 
@@ -57,6 +58,7 @@ and the timer is ready to start.
 
 ### UC-2: Control Timer
 **Actor:** User.
+
 **Precondition:** A valid session has been selected.
 
 **Main Flow:**
@@ -79,6 +81,7 @@ the user's requested action.
 
 ### UC-3: Run Countdown
 **Actor:** System (included by UC-2 during start or resume).
+
 **Precondition:** The timer is in the running state.
 
 **Main Flow:**
@@ -91,6 +94,7 @@ the user's requested action.
 
 ### UC-4: Notify Session Completion
 **Actor:** System (extends UC-3).
+
 **Precondition:** The countdown has reached zero.
 
 **Main Flow:**
