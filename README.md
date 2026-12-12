@@ -188,3 +188,17 @@ infrastructure/
 ## UML Sequence Diagram
 
 ![Sequence Diagram](diagrams/sequence-diagram.png)
+
+## Refactoring
+
+The initial AI-generated code was refactored according to Clean Code.
+
+| Before | After | Benefit |
+|---|---|---|
+| Long main() method | Extracted smaller methods | Readability |
+| Ambiguous variable names | Added more descriptive names | Clarity |
+| Magic numbers | Named constants | Makes time conversions easier to understand and maintain. |
+| Duplicate reset logic | Shared resetToIdle() method | Future changes only need to be made in one location |
+| Repeated invalid-action methods | Default interface methods | Simplified state implementation |
+| Driver directly accessed TimerManager | Access through PomodoroFacade | Hides internal timer operations |
+| Inconsistent formatting | Consistent braces, spacing, and indentation |  Makes the code easier to read, navigate, and review. |

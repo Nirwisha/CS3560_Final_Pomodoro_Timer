@@ -1,7 +1,13 @@
 package com.example.pomodoro.domain;
 
 public class FocusSession implements SessionStrategy {
-    public int getDuration() { return 25; }
+    @Override
+    public int getDurationMinutes() {
+        return 25;
+    }
 
-    public String getCompletionMessage() { return "Focus session complete!"; }
+    @Override
+    public String getCompletionMessage() {
+        return "Focus session complete!";
+    }
 }

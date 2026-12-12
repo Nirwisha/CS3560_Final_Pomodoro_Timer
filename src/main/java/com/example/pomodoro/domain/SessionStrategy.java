@@ -1,7 +1,7 @@
 package com.example.pomodoro.domain;
 
 public interface SessionStrategy {
-    int getDuration();
+    int getDurationMinutes();
 
     String getCompletionMessage();
 }
