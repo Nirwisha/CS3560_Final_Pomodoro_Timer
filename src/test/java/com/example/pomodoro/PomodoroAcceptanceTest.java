@@ -6,7 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.example.pomodoro.application.PomodoroFacade;
-import com.example.pomodoro.domain.FocusSession;
 import com.example.pomodoro.domain.SessionStrategy;
 import com.example.pomodoro.domain.TimerManager;
 import com.example.pomodoro.domain.TimerObserver;
